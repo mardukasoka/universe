@@ -61,3 +61,10 @@ SIMH provides historical-machine simulation for testing generated or preserved p
 - [IRSA release guide](https://irsa.ipac.caltech.edu/spherex-archive-documentation/spherex-data-releases/) (2026-11-18), rechecked 2026-11-29: QR2 is no longer searchable; direct downloads end after February 2027. Use DR1/QR3 for new work. [IRSA access guide](https://irsa.ipac.caltech.edu/spherex-archive-documentation/spherex-data-access/) identifies SIA2 collection `spherex_dr1` for wide-survey spectral images and an on-premises cutout service; prefer bounded cutouts over bulk transfers.
 - [IRSA news archive](https://irsa.ipac.caltech.edu/news.html), checked 2026-11-29: Euclid DR1-Foundation released 2026-11-12, covering approximately 1,900 square degrees of the wide survey. Candidate reference layer only; no ingestion verified.
 - Universe and Chess Atlas candidate Pages URLs could not be retrieved on 2026-11-29; HTTP status unknown. No broken-page classification. SIMH optional dependency and AI Matrix isolation unchanged.
+
+## Verification update — 2026-12-01
+
+- Draft PR #4 rechecked: open and draft, targeting `main` from the isolated feature branch.
+- Cosmology simulation timeline candidate: <https://mardukasoka.github.io/uranometria/web/cosmology-simulations/>. User supplied this address on 2026-12-01; independent web retrieval failed. Universe and Chess Atlas candidate URLs also could not be retrieved. HTTP status remains unknown for all three; do not classify as broken.
+- [MIT News, 2026-10-26](https://news.mit.edu/2026/watch-universe-emerge-from-dark-ages-with-lumina-1026), accessed 2026-12-01: Lumina models cosmic evolution beginning approximately 45 million years after the Big Bang through the first two billion years, including hydrogen and helium reionization. Register under cosmological simulation timelines, distinct from observed imagery. [Project website](https://lumina-simulation.com/) is linked by MIT; independent retrieval not established in this check. No simulation data ingested.
+- Real MAST acquisition remains unverified. Preserve the existing SIMH optional dependency and isolated AI Matrix boundary.
