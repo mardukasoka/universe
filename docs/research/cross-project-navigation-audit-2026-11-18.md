@@ -88,3 +88,9 @@ SIMH provides historical-machine simulation for testing generated or preserved p
 - [STScI JWST access documentation](https://jwst-docs.stsci.edu/accessing-jwst-data) checked 2026-12-05: products can be reprocessed quarterly; retain calibration version. [Public AWS registry](https://registry.opendata.aws/mast-jwst/) confirms anonymous access as a fallback, not yet tested for this product.
 - [Gaia@AIP download guide](https://gaia.aip.de/files/cms/services/download/) checked 2026-12-05: DR4 TAP access available; archive warns of high traffic and timeouts. Prefer a small bounded query, not bulk download. No query executed.
 - Universe, Chess Atlas and cosmology timeline URLs retried; retrieval unavailable, HTTP status unknown. SIMH optional dependency and standalone AI Matrix boundary unchanged.
+
+## Verification update — 2026-12-06
+
+- Draft PR #4 open, draft, unmerged. Scientific FITS workflow successful and application CI failed for commit `4bbd62b739bca85a060ea1e97e051e063c1f0a6d`. Offline acquisition guard tests added in `da01b8cd4f61bca18c21b0f855e77fda57c91049`, source read back; execution not yet verified. Run `python -m unittest discover -s scripts -p test_acquire_webb_benchmark.py`. Real acquisition remains pending; FITS filter/pupil identity is not explicitly enforced by acquisition CLI.
+- SPHEREx DR1 provenance verified 2026-12-06: [spectral images DOI](https://doi.org/10.26131/IRSA678) and [all-sky cube DOI](https://doi.org/10.26131/IRSA679). Distinguish individual calibrated images from the 102-channel derived cube; neither ingested. [Release guide](https://caltech-ipac.github.io/spherex-archive-documentation/spherex-data-releases/) dated 2026-11-18 confirms DR1/QR3 calibration compatibility.
+- Universe, Chess Atlas and cosmology timeline candidate URLs retried; retrieval unavailable, HTTP status unknown. Preserve standalone AI Matrix and SIMH as optional Transpiler emulation dependency; no repository duplication or deployment.
