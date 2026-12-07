@@ -69,6 +69,8 @@ def main():
         report = validate(path)
         if report["telescope"] != "JWST" or report["instrument"] != "NIRCAM":
             raise ValueError("Unexpected FITS instrument identity")
+        if report.get("filter") != "F322W2" or report.get("pupil") != "CLEAR":
+            raise ValueError("Unexpected FITS filter or pupil identity")
         report.update({"archive_uri": URI, "observation_id": OBS_ID,
                        "archive_size_bytes": size, "transfer_cap_bytes": CAP})
         with args.output.open("x", encoding="utf-8") as stream:
