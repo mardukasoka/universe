@@ -2,13 +2,13 @@
 
 This is a **review-branch inventory**, not a deployed navigation page. Repository existence is not evidence of a working public application. Do not add reciprocal links to deliberately isolated pages.
 
-| Area | Repository/source | Verified 2026-11-18 | Public application URL |
-| --- | --- | --- | --- |
-| Astronomy / Universe Atlas | https://github.com/mardukasoka/universe | GitHub API: public, not archived; default branch `main` | Not verified |
-| Historical computing / SIMH | https://github.com/mardukasoka/simh | GitHub API: public, not archived; default branch `master` | Not verified |
-| Universal Transpiler | https://github.com/mardukasoka/transpiler | GitHub API: public, not archived; default branch `master` | Not verified |
-| AI Evolution Matrix | https://github.com/mardukasoka/lattice-ai-evolution | GitHub API: public, not archived; default branch `main` | Not verified; standalone-page isolation must be preserved |
-| Games / Chess Atlas | https://github.com/mardukasoka/chess-atlas | GitHub API: public, not archived; default branch `main` | Not verified |
+| Area                        | Repository/source                                   | Verified 2026-11-18                                       | Public application URL                                    |
+| --------------------------- | --------------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------- |
+| Astronomy / Universe Atlas  | https://github.com/mardukasoka/universe             | GitHub API: public, not archived; default branch `main`   | Not verified                                              |
+| Historical computing / SIMH | https://github.com/mardukasoka/simh                 | GitHub API: public, not archived; default branch `master` | Not verified                                              |
+| Universal Transpiler        | https://github.com/mardukasoka/transpiler           | GitHub API: public, not archived; default branch `master` | Not verified                                              |
+| AI Evolution Matrix         | https://github.com/mardukasoka/lattice-ai-evolution | GitHub API: public, not archived; default branch `main`   | Not verified; standalone-page isolation must be preserved |
+| Games / Chess Atlas         | https://github.com/mardukasoka/chess-atlas          | GitHub API: public, not archived; default branch `main`   | Not verified                                              |
 
 ## Relationship without repository duplication
 
